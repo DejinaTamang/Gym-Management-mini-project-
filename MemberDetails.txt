@@ -1,0 +1,15 @@
+ID: 1
+Name: haha
+Location: sdn
+Phone: 9816252617
+Email: gd@gmail.com
+Gender: Male
+DOB: 1 January 1990
+Membership Start Date: 1 January 2020
+Attendance: 1
+Loyalty Points: 5.0
+Active Status: true
+Plan: basic
+Price: 6500.0
+
+----------------------

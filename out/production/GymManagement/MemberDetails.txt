@@ -1,0 +1,15 @@
+ID: 2222
+Name: jay park
+Location: pame
+Phone: 9876453647
+Email: g@gmail.com
+Gender: Male
+DOB: 1 January 2003
+Membership Start Date: 2024 April 6
+Attendance: 1
+Loyalty Points: 5.0
+Active Status: true
+Plan: Basic
+Price: 6500.0
+
+----------------------
